@@ -1,0 +1,152 @@
+:root {
+  --tinta: #4a1d3a;
+  --fundo: #ffe4ef;
+  --papel: #fff8fb;
+  --linha: #f4a9c8;
+  --rosa: #e8478b;
+  --rosa-escuro: #c42c70;
+  --rosa-claro: #ffd0e3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: var(--fundo);
+  color: var(--tinta);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+.app { 
+  max-width: 560px; 
+  margin: 0 auto; 
+  padding: 2rem 1rem 4rem; 
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--rosa-escuro);
+  margin: 0 0 1rem;
+}
+
+h3 { color: var(--rosa-escuro); }
+h2 { text-align: center; }
+
+form {
+  display: grid;
+  gap: 0.9rem;
+  background: var(--papel);
+  border: 2px solid var(--rosa);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+form div { display: grid; gap: 0.25rem; }
+
+label { 
+  font-size: 0.9rem; 
+  font-weight: 700; 
+}
+
+input {
+  font: inherit;
+  padding: 0.5rem 0.65rem;
+  border: 2px solid var(--linha);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--tinta);
+}
+
+input:focus-visible, button:focus-visible {
+  outline: 3px solid #ff9cc6;
+  outline-offset: 1px;
+}
+
+button {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--rosa-escuro);
+  border-radius: 999px;
+  background: var(--rosa);
+  color: #fff;
+}
+
+button:hover { background: var(--rosa-escuro); }
+
+button.excluir {
+  background: #fff;
+  color: var(--rosa-escuro);
+  padding: 0.2rem 0.7rem;
+  font-size: 0.8rem;
+}
+button.excluir:hover { background: var(--rosa-claro); }
+
+.mensagem { 
+  font-weight: 700; 
+  color: var(--rosa-escuro); 
+  min-height: 1.5rem; 
+}
+
+.contato {
+  background: var(--papel);
+  border: 2px solid var(--rosa);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.contato-topo { 
+  display: flex; 
+  align-items: center; 
+  gap: 0.7rem; 
+}
+
+.contato-topo strong { flex: 1; }
+
+.avatar {
+  width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  background: var(--rosa); color: #fff;
+  display: grid; place-items: center;
+  font-weight: 700;
+  border: 2px solid var(--rosa-escuro);
+  flex-shrink: 0;
+}
+
+.telefones {
+  list-style: none;
+  margin: 0.5rem 0 0 2.8rem;
+  padding: 0.4rem 0.8rem;
+  background: var(--rosa-claro);
+  border-radius: 8px;
+}
+
+.fundo {
+  position: fixed;
+  inset: 0;
+  background: rgba(74, 29, 58, 0.5);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.janela {
+  background: var(--papel);
+  border: 2px solid var(--rosa);
+  border-radius: 14px;
+  padding: 1.5rem;
+  max-width: 420px;
+  width: 100%;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.janela h3 { margin: 0; }
+.janela p { margin: 0; }
+
+.janela button.excluir { 
+  padding: 0.6rem 0.9rem; 
+  font-size: 1rem; 
+}
